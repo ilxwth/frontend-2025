@@ -1,0 +1,88 @@
+.text {
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.textarea {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  min-width: 80px;
+  min-height: 24px;
+  resize: vertical;
+  font-family: inherit;
+  font-size: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.resizeHandle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  z-index: 30;
+}
+.resizeHandle.tl {
+  left: 6px;
+  top: 6px;
+  cursor: nwse-resize;
+}
+.resizeHandle.tr {
+  right: 6px;
+  top: 6px;
+  cursor: nesw-resize;
+}
+.resizeHandle.bl {
+  left: 6px;
+  bottom: 6px;
+  cursor: nesw-resize;
+}
+.resizeHandle.br {
+  right: 6px;
+  bottom: 6px;
+  cursor: nwse-resize;
+}
+.resizeHandle.t {
+  left: 50%;
+  top: 6px;
+  transform: translateX(-50%);
+  cursor: ns-resize;
+}
+.resizeHandle.b {
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
+  cursor: ns-resize;
+}
+.resizeHandle.l {
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: ew-resize;
+}
+.resizeHandle.r {
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: ew-resize;
+}
+
+.selected {
+  outline: 1.5px solid #2563eb;
+  outline-offset: 0px;
+  border-radius: 6px;
+}

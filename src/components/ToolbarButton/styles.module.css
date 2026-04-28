@@ -1,0 +1,18 @@
+.btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn:hover {
+  box-shadow: 0 4px 12px rgba(2, 6, 23, 0.06);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+  box-shadow: none;
+  pointer-events: none;
+}

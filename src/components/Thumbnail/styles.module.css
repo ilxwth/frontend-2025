@@ -1,0 +1,25 @@
+.thumbSlide {
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+  background: transparent;
+  display: inline-block;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.thumbInner {
+  position: relative;
+}
+.thumbBackground {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.thumbElementImage {
+  overflow: hidden;
+  border-radius: 6px;
+}
+.thumbSelectedBorder {
+  outline: 1.8px solid #2563eb;
+  outline-offset: 0px;
+  border-radius: 6px;
+}
